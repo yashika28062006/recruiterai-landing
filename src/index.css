@@ -1,0 +1,154 @@
+/* ---------- Global ---------- */
+* {margin:0; padding:0; box-sizing:border-box; font-family:'Inter', sans-serif;}
+body {background-color:#EFF6FF; color:#404040; line-height:1.6;}
+a{text-decoration:none;}
+button{cursor:pointer; border:none; font-weight:600; transition:0.3s;}
+.container{width:90%; max-width:1300px; margin:auto;}
+
+/* ---------- Buttons ---------- */
+.btn-primary {
+  background: linear-gradient(90deg, #3B82F6 0%, #A5D8FF 100%);
+  color:#fff;
+  padding:14px 28px;
+  border-radius:12px;
+  font-size:1rem;
+  transition: all 0.3s;
+}
+.btn-primary:hover { transform:scale(1.05); box-shadow:0 8px 20px rgba(59,130,246,0.3); }
+
+.btn-outline {
+  border:2px solid #3B82F6;
+  color:#3B82F6;
+  padding:14px 28px;
+  border-radius:12px;
+  background:transparent;
+  transition: all 0.3s;
+}
+.btn-outline:hover {
+  background:#3B82F6;
+  color:#fff;
+  transform:scale(1.05);
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  padding:120px 0;
+  position:relative;
+  background:linear-gradient(135deg,#EFF6FF 0%,#FFFFFF 100%);
+  overflow:hidden;
+}
+.hero h1 { font-size:3rem; font-weight:800; margin-bottom:20px; line-height:1.2;}
+.hero p { font-size:1.25rem; margin-bottom:30px; color:#737373; }
+.hero-bubbles {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:20px;
+  position:relative;
+  z-index:2;
+}
+.hero-bubbles div {
+  background:#D0BCFF;
+  padding:25px;
+  border-radius:25px;
+  width:260px;
+  box-shadow:0 15px 35px rgba(0,0,0,0.1);
+  transition: all 0.3s;
+}
+.hero-bubbles div:hover {
+  transform: translateY(-10px);
+  box-shadow:0 25px 50px rgba(0,0,0,0.15);
+}
+
+/* ---------- Flowcharts ---------- */
+.flowchart-card {
+  background:#A5D8FF;
+  border-radius:20px;
+  padding:25px;
+  width:320px;
+  margin:15px;
+  box-shadow:0 15px 35px rgba(0,0,0,0.08);
+  transition:all 0.3s;
+}
+.flowchart-card:hover { transform:translateY(-8px); box-shadow:0 25px 50px rgba(0,0,0,0.15); }
+
+/* ---------- Metrics ---------- */
+.metric-card {
+  background: linear-gradient(135deg, #B197FC 0%, #D0BCFF 100%);
+  padding:25px;
+  margin:15px;
+  border-radius:20px;
+  width:260px;
+  text-align:center;
+  box-shadow:0 12px 30px rgba(0,0,0,0.08);
+  transition:all 0.3s;
+}
+.metric-card:hover { transform:translateY(-8px); box-shadow:0 25px 50px rgba(0,0,0,0.15); }
+.metric-card h3 { font-size:2rem; font-weight:800; color:#fff; }
+.metric-card h4 { margin-top:10px; color:#fff; }
+
+/* ---------- Platform Slider ---------- */
+.platform-slider {
+  display:flex;
+  overflow-x:auto;
+  gap:30px;
+  padding:20px 0;
+  scroll-behavior:smooth;
+}
+.platform-slider::-webkit-scrollbar{display:none;}
+.platform-slider div {
+  flex:0 0 auto;
+  width:130px; height:60px;
+  background:#fff;
+  display:flex; align-items:center; justify-content:center;
+  border-radius:12px;
+  filter:grayscale(100%);
+  box-shadow:0 6px 18px rgba(0,0,0,0.08);
+  transition:all 0.3s;
+}
+.platform-slider div:hover { filter:grayscale(0); transform:scale(1.05); box-shadow:0 15px 35px rgba(0,0,0,0.15); }
+
+/* ---------- Testimonials ---------- */
+.testimonial-card {
+  background: #D0BCFF;
+  border-radius:20px;
+  padding:25px;
+  width:320px;
+  margin:10px;
+  box-shadow:0 15px 35px rgba(0,0,0,0.1);
+  transition:all 0.3s;
+}
+.testimonial-card:hover { transform:translateY(-10px); box-shadow:0 25px 50px rgba(0,0,0,0.15); }
+
+/* ---------- FAQ ---------- */
+.faq-card {
+  margin-bottom:15px;
+  background:#A5D8FF;
+  padding:18px;
+  border-radius:12px;
+  cursor:pointer;
+  transition:all 0.3s;
+}
+.faq-card:hover { background:#B197FC; color:#fff; }
+
+/* ---------- Final CTA ---------- */
+.final-cta {
+  background: linear-gradient(135deg,#3B82F6 0%,#A5D8FF 100%);
+  color:#fff;
+  padding:100px 0;
+  text-align:center;
+}
+.final-cta button.btn-outline {
+  color:#fff;
+  border-color:#fff;
+}
+.final-cta button.btn-primary {
+  background: #fff;
+  color:#3B82F6;
+}
+
+/* ---------- Responsive ---------- */
+@media(max-width:1024px){ .hero h1{font-size:2.4rem;} }
+@media(max-width:768px){ 
+  .flex-row,.hero-bubbles,.flowcharts,.metrics{ flex-direction:column; align-items:center; }
+}

@@ -1,0 +1,34 @@
+.testimonial-card {
+    background: rgba(255, 255, 255, 0.9); /* slightly transparent */
+    backdrop-filter: blur(10px);          /* frosted glass effect */
+    border-radius: 2rem 1rem 2rem 1rem;  /* organic pill-like shape */
+    padding: 1.5rem 1rem;
+    max-width: 260px;
+    text-align: center;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08); /* subtle shadow */
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  
+  .testimonial-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 18px 30px rgba(0, 0, 0, 0.12);
+  }
+  
+  .testimonial-card img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    margin-bottom: 12px;
+  }
+  
+  section h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: #3B82F6; /* Primary color from your palette */
+  }
+  
+  section {
+    background: #EFF6FF; /* Primary BG color for light contrast */
+    padding: 4rem 1rem;
+  }
+  
